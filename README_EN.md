@@ -381,11 +381,13 @@ Issues and Pull Requests are welcome!
 
 ### Development Environment
 
-This project can be developed using VS Code Dev Containers.
+The development environment is provided by a Nix flake and direnv.
 
-1. Open the project in VS Code
-2. Select "Reopen in Container"
-3. Start development in the container
+1. Install [Nix](https://nixos.org/) (with flakes enabled) and [direnv](https://direnv.net/)
+2. Run `direnv allow` once in the repository root (or `nix develop` if you don't use direnv)
+3. From then on, Go and the dev tools (gopls, golangci-lint, etc.) are available whenever you enter the directory
+
+In VS Code, install the [direnv extension](https://marketplace.visualstudio.com/items?itemName=mkhl.direnv) so the editor uses the same Go.
 
 ### Build
 
